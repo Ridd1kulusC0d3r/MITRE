@@ -207,3 +207,9 @@ Cinco entradas novas (E136–E140), 10 entradas tiradas de "não verificado" e v
 ### Unificação — 22/11/2026
 
 A atualização de 21/11 foi mesclada com a `main` (que já tinha recebido as revisões de 18/11 e 21/11) e com as revisões diárias de 19, 20 e 22/11, que repetiam mitreattack-python 6.4.1, Workbench REST API v4.27.0-alpha.2 e ATT&CK em Excel. Entraram também os sinais do monitor de 16/11/2026 (issue #9): `archived`, `license_api`, `pushed_at` e `latest_release` em 74 entradas, sem alterar `reviewed_on`. O **ATLAS Navigator (E104)** passou de `ativo` para `baixa-atividade`: não recebe push desde 24/06/2024.
+
+### Revisão incremental — 04/12/2026
+
+Varredura de `attack.mitre.org` e da [organização mitre-attack](https://github.com/orgs/mitre-attack/repositories): **21 repositórios, nenhum novo**, e nenhuma tag nova (`git ls-remote`) em Navigator (v5.3.2), Workbench (v4.19.0 · v4.20.0-alpha.1), REST API (v4.26.1 · v4.27.0-alpha.2), TAXII server (v2.0.1), attack-stix-data (v20.1) e attack-data-model (v4.12.0 · v5.0.0-beta.3). mitreattack-python segue em 6.4.1 (PyPI) e o npm mantém `latest` em 4.10.1. O push de 03/12/2026 no Navigator é só de dependências. ATT&CK segue em **v20.1** e o site em **v5.2.1**.
+
+Única mudança: a entrada **E112** passou a apontar os 8 cursos da página [Training](https://attack.mitre.org/resources/learn-more-about-attack/training/) e os 4 guias *Get Started* por papel (inteligência, detecção, emulação, avaliação). Os materiais são de 2018–2019 e o curso de CTI usa ATT&CK v8; confira IDs na versão atual.
