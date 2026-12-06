@@ -13,7 +13,7 @@
   "output": "Cenários e técnicas de ameaça para IA",
   "priority": "P1",
   "status": "ativo",
-  "version": "v2026.10 · 28/10/2026",
+  "version": "v2026.11 · 27/11/2026",
   "formats": [
     "YAML",
     "STIX",
@@ -24,7 +24,7 @@
     "E078",
     "E079"
   ],
-  "notes": "16 táticas, 129 técnicas, 92 subtécnicas, 44 mitigações, 77 estudos de caso, 44 entidades e 37 softwares (CHANGELOG oficial). A 2026.10 renomeou AML.T0010 para Supply Chain Compromise e AML.T0005 para Replicate AI Model Behavior, e moveu subtécnicas de AML.T0024 para AML.T0137: revise mapeamentos por ID. Use dist/ATLAS-latest.yaml; dist/ATLAS.yaml foi depreciado.",
-  "reviewed_on": "2026-11-11",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+  "notes": "16 táticas, 137 técnicas, 98 subtécnicas, 44 mitigações, 85 estudos de caso, 50 entidades e 39 softwares (CHANGELOG oficial da 2026.11). A 2026.11 trouxe técnicas de hardware e aceleradores (AML.T0150–T0153, AML.T0017.004), promoveu Poison AI Model (AML.T0147) e Embed Malicious Code in AI Artifacts (AML.T0148) a técnicas próprias, renomeou AML.T0018 para Manipulate AI Model Artifact e AML.T0067 para LLM Response Components Manipulation, e incluiu 8 estudos de caso (AML.CS0077–CS0084). Formato v6.2.0: plataforma Hardware nova e Enterprise renomeada para Cyber; revise mapeamentos por ID e filtros de plataforma. Use dist/ATLAS-latest.yaml; dist/ATLAS.yaml foi depreciado.",
+  "reviewed_on": "2026-12-06",
+  "verification": "Tag Git v2026.11 (commit 1d789c0 de 27/11/2026, Release v6.2.0) e CHANGELOG.md de mitre-atlas/atlas-data conferidos em 06/12/2026"
 }
