@@ -18,7 +18,7 @@
     "E001",
     "E113"
   ],
-  "notes": "FAQ: https://attack.mitre.org/resources/faq/",
-  "reviewed_on": "2026-10-22",
-  "verification": "Página da organização mitre-attack no GitHub e attack.mitre.org consultadas em 22/10/2026"
+  "notes": "FAQ: https://attack.mitre.org/resources/faq/ · Trainings oficiais (https://attack.mitre.org/resources/learn-more-about-attack/training/): CTI, Purple Teaming Fundamentals, ATT&CK Fundamentals, Adversary Emulation, Access Tokens Technical Primer, SOC Assessments, TTP-Based Threat Hunting and Detection Engineering e Detection Engineering. O curso de CTI usa vídeos no YouTube e camadas do Navigator sobre ATT&CK v8: conceitos valem, IDs e exemplos precisam ser conferidos na versão atual. Guias Get Started por papel: /resources/get-started/threat-intelligence, detections-and-analytics, adversary-emulation-and-red-teaming e assessment-and-engineering (materiais de 2018–2019).",
+  "reviewed_on": "2026-12-04",
+  "verification": "Páginas Learn More, Training (8 cursos), Training/CTI e os 4 guias Get Started de attack.mitre.org lidos em 04/12/2026 (rodapé: conteúdo v20.1, site v5.2.1)"
 }
