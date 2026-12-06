@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "reviewed_on": "2026-11-22",
+  "reviewed_on": "2026-11-25",
   "timezone": "America/Sao_Paulo",
   "scope": "Ecossistema de cibersegurança MITRE e recursos externos relacionados; não inventário institucional exaustivo",
   "verification_limits": "Pesquisa documental; ferramentas não executadas. Campos ausentes: não coletados. archived=false não comprova manutenção ativa. pushed_at não equivale a último release. license_api não substitui leitura da licença. Status 'n/v' = não verificado. Tag Git indica marco publicado, não necessariamente release estável.",
@@ -3770,6 +3770,30 @@
       "notes": "Faz parte do programa Mappings Explorer (E037): os dados são navegados e baixados por lá.",
       "reviewed_on": "2026-11-21",
       "verification": "Página do projeto em ctid.mitre.org/projects lida em 21/11/2026 (publicação de jan/2025)"
+    },
+    {
+      "id": "E141",
+      "name": "ATT&CK Benefactors Program",
+      "url": "https://attack.mitre.org/resources/engage-with-attack/benefactors/",
+      "origin": "MITRE",
+      "owner_type": "mitre",
+      "layer": "formacao",
+      "domains": [
+        "enterprise",
+        "mobile",
+        "ics-ot"
+      ],
+      "purpose": "Programa de doações financeiras que sustenta a evolução do ATT&CK (pesquisa em domínios sub-representados, ameaças emergentes e engajamento da comunidade); benfeitores recebem reconhecimento público e briefings com a liderança do ATT&CK. Não é ferramenta nem conteúdo técnico.",
+      "output": "Contexto de financiamento e sustentabilidade do ATT&CK; caminho para apoio institucional (via ctid.mitre.org/donate)",
+      "priority": "P2",
+      "status": "ativo",
+      "relations": [
+        "E001",
+        "E110",
+        "E135"
+      ],
+      "reviewed_on": "2026-11-25",
+      "verification": "Página attack.mitre.org/resources/engage-with-attack/benefactors/ lida em 25/11/2026 (link no menu Resources; níveis Advocates, Friends e Supporters; botão 'Become a Benefactor' aponta para ctid.mitre.org/donate)"
     }
   ],
   "historical": [

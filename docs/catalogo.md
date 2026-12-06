@@ -4,7 +4,7 @@
 
 [← Início](../README.md) · [Explorador interativo](../index.html) · [Crosswalks](crosswalks.md) · [Novidades 2026](novidades-2026.md) · [Histórico](historico-e-manutencao.md)
 
-Revisão: **2026-11-22** · **137 entradas** (frameworks, ferramentas, dados, padrões e publicações). P1 = comece aqui; P2 = aprofunde por necessidade. Não é ranking de mercado.
+Revisão: **2026-11-25** · **138 entradas** (frameworks, ferramentas, dados, padrões e publicações). P1 = comece aqui; P2 = aprofunde por necessidade. Não é ranking de mercado.
 
 **Legenda.** Origem: 🟦 MITRE oficial · 🟩 MITRE CTID · 🟪 Colaboração MITRE · 🟫 Fundação aberta (código MITRE doado) · ⬛ Governo · ⬜ Organismo de padrão · 🟨 Comunidade · 🟧 Fornecedor · ◻️ Outro  
 Status: ✅ Ativo · ⏸️ Baixa atividade · 🧊 Parado · ❔ Não verificado
@@ -27,7 +27,7 @@ Status: ✅ Ativo · ⏸️ Baixa atividade · 🧊 Parado · ❔ Não verificad
 | 🗄️ [dados](#dados) | Como consumir por código | 22 |
 | ⚙️ [conformidade](#conformidade) | Como automatizar conformidade | 5 |
 | 📐 [padrao](#padrao) | Padrões de base | 4 |
-| 🎓 [formacao](#formacao) | Como aprender | 8 |
+| 🎓 [formacao](#formacao) | Como aprender | 9 |
 
 <a id="adversario"></a>
 ## 🎯 O que o adversário faz
@@ -447,6 +447,7 @@ Status: ✅ Ativo · ⏸️ Baixa atividade · 🧊 Parado · ❔ Não verificad
 |:-:|---|---|---|---|---|:-:|
 | ✅ | **[ATT&CK — Learn More e FAQ](https://attack.mitre.org/resources/learn-more-about-attack/)** `E112` | 🟦 MITRE | Material oficial de introdução, treinamento e perguntas frequentes. | — | Enterprise, Mobile, ICS/OT | P1 |
 | ✅ | **[ATT&CK Advisory Council](https://attack.mitre.org/resources/attack-advisory-council/)** `E135` | 🟦 MITRE | Conselho consultivo independente (governo, indústria e academia) que orienta a MITRE sobre estratégia, roadmap, metodologia, qualidade e sustentabilidade do ATT&CK; não tem autoridade de governança. | — | Enterprise, Mobile, ICS/OT | P2 |
+| ✅ | **[ATT&CK Benefactors Program](https://attack.mitre.org/resources/engage-with-attack/benefactors/)** `E141` | 🟦 MITRE | Programa de doações financeiras que sustenta a evolução do ATT&CK (pesquisa em domínios sub-representados, ameaças emergentes e engajamento da comunidade); benfeitores recebem reconhecimento público e briefings com a liderança do ATT&CK. Não é ferramenta nem conteúdo técnico. | — | Enterprise, Mobile, ICS/OT | P2 |
 | ✅ | **[ATT&CKcon](https://attack.mitre.org/resources/attackcon/)** `E113` | 🟦 MITRE | Conferência anual do ATT&CK, com palestras gravadas. | 7.0 · 27–28/10/2026, McLean (EUA) | Enterprise, Mobile, ICS/OT | P2 |
 | ⏸️ | **[CTID Public Resources](https://github.com/center-for-threat-informed-defense/public-resources)** `E039` | 🟩 MITRE / CTID | Localizar materiais públicos do Center. | — | Geral | P2 |
 | ⏸️ | **[CTID Workshop](https://github.com/center-for-threat-informed-defense/workshop)** `E052` | 🟩 MITRE / CTID | Acessar materiais de workshops do Center. | — | Geral | P2 |
@@ -458,6 +459,7 @@ Status: ✅ Ativo · ⏸️ Baixa atividade · 🧊 Parado · ❔ Não verificad
 
 - **ATT&CK — Learn More e FAQ** — entrega: Base comum de vocabulário para o time. FAQ: https://attack.mitre.org/resources/faq/ ↔ ATT&CK, ATT&CKcon.
 - **ATT&CK Advisory Council** — entrega: Contexto de governança e direção de longo prazo do ATT&CK. ↔ ATT&CK, ATT&CK Updates e Version History.
+- **ATT&CK Benefactors Program** — entrega: Contexto de financiamento e sustentabilidade do ATT&CK; caminho para apoio institucional (via ctid.mitre.org/donate). ↔ ATT&CK, Contribuir com o ATT&CK, ATT&CK Advisory Council.
 - **ATT&CKcon** — entrega: Casos de uso da comunidade. ↔ ATT&CK.
 - **eCTF** — entrega: Experiência de projeto e avaliação. ↔ EMB3D.
 - **Grid Watch** — entrega: Alvo de laboratório para os plugins do Caldera for OT. Simulação simplificada, criada por estudantes em colaboração com a MITRE; não representa uma subestação real. Licença Apache-2.0 (arquivo LICENSE). ↔ Caldera for OT.
