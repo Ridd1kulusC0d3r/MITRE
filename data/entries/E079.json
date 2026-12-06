@@ -12,7 +12,7 @@
   "output": "ATLAS-latest.yaml e manifesto de versões",
   "priority": "P1",
   "status": "ativo",
-  "version": "conteúdo 2026.10 · 28/10/2026",
+  "version": "conteúdo 2026.11 · 27/11/2026 (formato v6.2.0)",
   "formats": [
     "YAML",
     "STIX",
@@ -26,7 +26,7 @@
   "archived": false,
   "license_api": "NOASSERTION",
   "pushed_at": "2026-10-28T22:54:41Z",
-  "latest_release": "v2026.10 · 2026-10-28",
-  "reviewed_on": "2026-11-11",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+  "latest_release": "v2026.11 · 2026-11-27",
+  "reviewed_on": "2026-12-06",
+  "verification": "Tag Git v2026.11 (Release v6.2.0, 27/11/2026) e dist/v6/ATLAS-2026.11.yaml conferidos em 06/12/2026"
 }

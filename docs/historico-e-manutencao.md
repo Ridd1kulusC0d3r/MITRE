@@ -213,3 +213,21 @@ A atualização de 21/11 foi mesclada com a `main` (que já tinha recebido as re
 Varredura de `attack.mitre.org` (página inicial, menu Resources, ATT&CK Data & Tools e `CHANGELOG.md` do site) e da organização `mitre-attack` (20 repositórios na busca, mais `caret`). Nenhuma ferramenta, framework ou repositório novo, e nenhuma tag nova: Navigator `v5.3.2`, Workbench `v4.19.0` (`v4.20.0-alpha.1`), REST API `v4.26.1` (`v4.27.0-alpha.2`), TAXII Server `v2.0.1`, `attack-stix-data` `v20.1`, `mitreattack-python` `v6.4.1` e ATT&CK Data Model `v4.12.0` (`v5.0.0-beta.3`). ATT&CK segue em **v20.1** e o site em **v5.2.1** (05/11/2026).
 
 Lacuna preenchida: **ATT&CK Benefactors Program (E141)**. A página fica no menu Resources e descreve o programa de doações que financia o ATT&CK. Não é ferramenta; entrou ao lado das outras páginas institucionais (E110, E113 e E135).
+
+### Revisão incremental — 04/12/2026
+
+Varredura de `attack.mitre.org` e da [organização mitre-attack](https://github.com/orgs/mitre-attack/repositories): **21 repositórios, nenhum novo**, e nenhuma tag nova (`git ls-remote`) em Navigator (v5.3.2), Workbench (v4.19.0 · v4.20.0-alpha.1), REST API (v4.26.1 · v4.27.0-alpha.2), TAXII server (v2.0.1), attack-stix-data (v20.1) e attack-data-model (v4.12.0 · v5.0.0-beta.3). mitreattack-python segue em 6.4.1 (PyPI) e o npm mantém `latest` em 4.10.1. O push de 03/12/2026 no Navigator é só de dependências. ATT&CK segue em **v20.1** e o site em **v5.2.1**.
+
+Única mudança: a entrada **E112** passou a apontar os 8 cursos da página [Training](https://attack.mitre.org/resources/learn-more-about-attack/training/) e os 4 guias *Get Started* por papel (inteligência, detecção, emulação, avaliação). Os materiais são de 2018–2019 e o curso de CTI usa ATT&CK v8; confira IDs na versão atual.
+
+### Revisão incremental — 06/12/2026
+
+Varredura de `attack.mitre.org` e da [organização `mitre-attack`](https://github.com/orgs/mitre-attack/repositories): **21 repositórios, nenhum novo**; ATT&CK segue em **v20.1** (05/11/2026). Sem tag nova em Navigator `v5.3.2` (push em 05/12/2026 sem release), Workbench `v4.19.0`, REST API `v4.26.1`, TAXII Server `v2.0.1`, `attack-stix-data` `v20.1` e ATT&CK Data Model (`latest` 4.10.1, `next` 4.12.0 no npm). `mitreattack-python` segue em **6.4.1** no PyPI e o site em **v5.2.1**.
+
+Única novidade: **ATLAS 2026.11** (tag `v2026.11` de `mitre-atlas/atlas-data`, 27/11/2026, formato v6.2.0), refletida em ATLAS (E004) e ATLAS Data (E079).
+
+| Item | Antes | Agora |
+|---|---|---|
+| ATLAS (E004) e ATLAS Data (E079) | v2026.10 · 28/10/2026 | **v2026.11 · 27/11/2026**: 137 técnicas (+8), 98 subtécnicas (+6), 85 estudos de caso (+8), 50 entidades, 39 softwares |
+
+Mudanças que afetam quem mapeia por ID: técnicas de hardware e aceleradores (AML.T0150 a T0153 e AML.T0017.004), Poison AI Model (AML.T0147) e Embed Malicious Code in AI Artifacts (AML.T0148) separadas de AML.T0018, que passou a se chamar Manipulate AI Model Artifact; AML.T0067 virou LLM Response Components Manipulation. No formato v6.2.0 a plataforma Enterprise passou a se chamar Cyber e surgiram a plataforma Hardware e o tipo de estudo de caso Research.
