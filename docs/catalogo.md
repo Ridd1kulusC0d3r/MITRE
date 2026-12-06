@@ -4,7 +4,7 @@
 
 [← Início](../README.md) · [Explorador interativo](../index.html) · [Crosswalks](crosswalks.md) · [Novidades 2026](novidades-2026.md) · [Histórico](historico-e-manutencao.md)
 
-Revisão: **2026-11-25** · **138 entradas** (frameworks, ferramentas, dados, padrões e publicações). P1 = comece aqui; P2 = aprofunde por necessidade. Não é ranking de mercado.
+Revisão: **2026-12-06** · **138 entradas** (frameworks, ferramentas, dados, padrões e publicações). P1 = comece aqui; P2 = aprofunde por necessidade. Não é ranking de mercado.
 
 **Legenda.** Origem: 🟦 MITRE oficial · 🟩 MITRE CTID · 🟪 Colaboração MITRE · 🟫 Fundação aberta (código MITRE doado) · ⬛ Governo · ⬜ Organismo de padrão · 🟨 Comunidade · 🟧 Fornecedor · ◻️ Outro  
 Status: ✅ Ativo · ⏸️ Baixa atividade · 🧊 Parado · ❔ Não verificado
@@ -34,7 +34,7 @@ Status: ✅ Ativo · ⏸️ Baixa atividade · 🧊 Parado · ❔ Não verificad
 
 | | Projeto | Origem | Para que usar | Versão / estado | Domínios | Prio |
 |:-:|---|---|---|---|---|:-:|
-| ✅ | **[ATLAS](https://atlas.mitre.org/)** `E004` | 🟦 MITRE | Modelar ameaças contra sistemas de IA e agentes: prompt injection, jailbreak, envenenamento de dados e abuso de ferramentas. | v2026.10 · 28/10/2026 | IA | P1 |
+| ✅ | **[ATLAS](https://atlas.mitre.org/)** `E004` | 🟦 MITRE | Modelar ameaças contra sistemas de IA e agentes: prompt injection, jailbreak, envenenamento de dados e abuso de ferramentas. | v2026.11 · 27/11/2026 | IA | P1 |
 | ✅ | **[ATT&CK](https://attack.mitre.org/)** `E001` | 🟦 MITRE | Descrever comportamentos adversários observados; Enterprise, Mobile e ICS. | v20.1 · 05/11/2026 (v20.0 em 13/10/2026) | Enterprise, Mobile, ICS/OT, IA | P1 |
 | ✅ | **[ATT&CK for ICS](https://attack.mitre.org/matrices/ics/)** `E115` | 🟦 MITRE | Comportamentos adversários contra sistemas de controle industrial. | v20.1 · 05/11/2026 | ICS/OT | P1 |
 | ✅ | **[AADAPT](https://aadapt.mitre.org/)** `E076` | 🟦 MITRE | Táticas e técnicas contra blockchain, ativos digitais e pagamentos com cripto. | lançado em 14/07/2025 | Ativos digitais, Fraude | P2 |
@@ -52,7 +52,7 @@ Status: ✅ Ativo · ⏸️ Baixa atividade · 🧊 Parado · ❔ Não verificad
 
 <details><summary>Notas e relações</summary>
 
-- **ATLAS** — entrega: Cenários e técnicas de ameaça para IA. 16 táticas, 129 técnicas, 92 subtécnicas, 44 mitigações, 77 estudos de caso, 44 entidades e 37 softwares (CHANGELOG oficial). A 2026.10 renomeou AML.T0010 para Supply Chain Compromise e AML.T0005 para Replicate AI Model Behavior, e moveu subtécnicas de AML.T0024 para AML.T0137: revise mapeamentos por ID. Use dist/ATLAS-latest.yaml; dist/ATLAS.yaml foi depreciado. ↔ ATT&CK, Secure AI (CTID), ATLAS Data.
+- **ATLAS** — entrega: Cenários e técnicas de ameaça para IA. 16 táticas, 137 técnicas, 98 subtécnicas, 44 mitigações, 85 estudos de caso, 50 entidades e 39 softwares (CHANGELOG oficial da 2026.11). A 2026.11 trouxe técnicas de hardware e aceleradores (AML.T0150–T0153, AML.T0017.004), promoveu Poison AI Model (AML.T0147) e Embed Malicious Code in AI Artifacts (AML.T0148) a técnicas próprias, renomeou AML.T0018 para Manipulate AI Model Artifact e AML.T0067 para LLM Response Components Manipulation, e incluiu 8 estudos de caso (AML.CS0077–CS0084). Formato v6.2.0: plataforma Hardware nova e Enterprise renomeada para Cyber; revise mapeamentos por ID e filtros de plataforma. Use dist/ATLAS-latest.yaml; dist/ATLAS.yaml foi depreciado. ↔ ATT&CK, Secure AI (CTID), ATLAS Data.
 - **ATT&CK** — entrega: Técnicas e procedimentos com evidência. v19 dividiu Defense Evasion em Stealth (TA0005) e Defense Impairment (TA0112); v20 trouxe técnicas de IA (prompt injection direta e indireta T1699/T1698, AI-Enabled Exfiltration T1700) e anti-automação (T1696). Enterprise v20.1: 227 técnicas, 479 subtécnicas, 706 Detection Strategies, 1.773 Analytics. A v20.1 (05/11/2026) é correção de dados: nenhuma técnica entrou, saiu ou mudou de nome em Enterprise, Mobile ou ICS. Seções do site: Matrices, Tactics, Techniques, Mitigations, Assets (ICS), Detection Strategies, Analytics, Data Components, Groups, Software e Campaigns. ↔ CAPEC, D3FEND, Engage, CAR, Sigma, Atomic Red Team, RE&CT, Mappings Explorer, ATT&CK Detection Strategies e Analytics.
 - **ATT&CK for ICS** — entrega: Cenários OT com técnicas, ativos e mitigações. v20: 12 táticas, 78 técnicas, 26 subtécnicas, 18 Assets, 106 Detection Strategies, 302 Analytics. Subtécnicas existem desde a v19. ↔ ATT&CK, Defending OT with ATT&CK, D3FEND, ESTM.
 - **AADAPT** — entrega: Cenários de ameaça para ativos digitais. ↔ ATT&CK, Fight Fraud Framework.
@@ -350,7 +350,7 @@ Status: ✅ Ativo · ⏸️ Baixa atividade · 🧊 Parado · ❔ Não verificad
 
 | | Projeto | Origem | Para que usar | Versão / estado | Domínios | Prio |
 |:-:|---|---|---|---|---|:-:|
-| ✅ | **[ATLAS Data](https://github.com/mitre-atlas/atlas-data)** `E079` | 🟦 MITRE | Distribuir o ATLAS em YAML versionado (conteúdo AAAA.MM, formato semver). | conteúdo 2026.10 · 28/10/2026 | IA | P1 |
+| ✅ | **[ATLAS Data](https://github.com/mitre-atlas/atlas-data)** `E079` | 🟦 MITRE | Distribuir o ATLAS em YAML versionado (conteúdo AAAA.MM, formato semver). | conteúdo 2026.11 · 27/11/2026 (formato v6.2.0) | IA | P1 |
 | ✅ | **[ATT&CK Data Model](https://github.com/mitre-attack/attack-data-model)** `E029` | 🟦 MITRE | Validar e manipular dados ATT&CK com schemas TypeScript/Zod. | v4.12.0 (tag · npm dist-tag next; latest ainda 4.10.1) · v5.0.0-beta.3 (beta) | Enterprise | P1 |
 | ✅ | **[ATT&CK STIX 2.0](https://github.com/mitre/cti)** `E027` | 🟦 MITRE | Consultar a representação STIX 2.0. | tag ATT&CK-v20.1 | Enterprise, Mobile, ICS/OT | P1 |
 | ✅ | **[ATT&CK STIX 2.1](https://github.com/mitre-attack/attack-stix-data)** `E026` | 🟦 MITRE | Consumir a base ATT&CK em formato estruturado. | v20.1 · 05/11/2026 | Enterprise, Mobile, ICS/OT | P1 |
@@ -457,7 +457,7 @@ Status: ✅ Ativo · ⏸️ Baixa atividade · 🧊 Parado · ❔ Não verificad
 
 <details><summary>Notas e relações</summary>
 
-- **ATT&CK — Learn More e FAQ** — entrega: Base comum de vocabulário para o time. FAQ: https://attack.mitre.org/resources/faq/ ↔ ATT&CK, ATT&CKcon.
+- **ATT&CK — Learn More e FAQ** — entrega: Base comum de vocabulário para o time. FAQ: https://attack.mitre.org/resources/faq/ · Trainings oficiais (https://attack.mitre.org/resources/learn-more-about-attack/training/): CTI, Purple Teaming Fundamentals, ATT&CK Fundamentals, Adversary Emulation, Access Tokens Technical Primer, SOC Assessments, TTP-Based Threat Hunting and Detection Engineering e Detection Engineering. O curso de CTI usa vídeos no YouTube e camadas do Navigator sobre ATT&CK v8: conceitos valem, IDs e exemplos precisam ser conferidos na versão atual. Guias Get Started por papel: /resources/get-started/threat-intelligence, detections-and-analytics, adversary-emulation-and-red-teaming e assessment-and-engineering (materiais de 2018–2019). ↔ ATT&CK, ATT&CKcon.
 - **ATT&CK Advisory Council** — entrega: Contexto de governança e direção de longo prazo do ATT&CK. ↔ ATT&CK, ATT&CK Updates e Version History.
 - **ATT&CK Benefactors Program** — entrega: Contexto de financiamento e sustentabilidade do ATT&CK; caminho para apoio institucional (via ctid.mitre.org/donate). ↔ ATT&CK, Contribuir com o ATT&CK, ATT&CK Advisory Council.
 - **ATT&CKcon** — entrega: Casos de uso da comunidade. ↔ ATT&CK.

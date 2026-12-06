@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "reviewed_on": "2026-11-25",
+  "reviewed_on": "2026-12-06",
   "timezone": "America/Sao_Paulo",
   "scope": "Ecossistema de cibersegurança MITRE e recursos externos relacionados; não inventário institucional exaustivo",
   "verification_limits": "Pesquisa documental; ferramentas não executadas. Campos ausentes: não coletados. archived=false não comprova manutenção ativa. pushed_at não equivale a último release. license_api não substitui leitura da licença. Status 'n/v' = não verificado. Tag Git indica marco publicado, não necessariamente release estável.",
@@ -122,7 +122,7 @@
       "output": "Cenários e técnicas de ameaça para IA",
       "priority": "P1",
       "status": "ativo",
-      "version": "v2026.10 · 28/10/2026",
+      "version": "v2026.11 · 27/11/2026",
       "formats": [
         "YAML",
         "STIX",
@@ -133,9 +133,9 @@
         "E078",
         "E079"
       ],
-      "notes": "16 táticas, 129 técnicas, 92 subtécnicas, 44 mitigações, 77 estudos de caso, 44 entidades e 37 softwares (CHANGELOG oficial). A 2026.10 renomeou AML.T0010 para Supply Chain Compromise e AML.T0005 para Replicate AI Model Behavior, e moveu subtécnicas de AML.T0024 para AML.T0137: revise mapeamentos por ID. Use dist/ATLAS-latest.yaml; dist/ATLAS.yaml foi depreciado.",
-      "reviewed_on": "2026-11-11",
-      "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+      "notes": "16 táticas, 137 técnicas, 98 subtécnicas, 44 mitigações, 85 estudos de caso, 50 entidades e 39 softwares (CHANGELOG oficial da 2026.11). A 2026.11 trouxe técnicas de hardware e aceleradores (AML.T0150–T0153, AML.T0017.004), promoveu Poison AI Model (AML.T0147) e Embed Malicious Code in AI Artifacts (AML.T0148) a técnicas próprias, renomeou AML.T0018 para Manipulate AI Model Artifact e AML.T0067 para LLM Response Components Manipulation, e incluiu 8 estudos de caso (AML.CS0077–CS0084). Formato v6.2.0: plataforma Hardware nova e Enterprise renomeada para Cyber; revise mapeamentos por ID e filtros de plataforma. Use dist/ATLAS-latest.yaml; dist/ATLAS.yaml foi depreciado.",
+      "reviewed_on": "2026-12-06",
+      "verification": "Tag Git v2026.11 (commit 1d789c0 de 27/11/2026, Release v6.2.0) e CHANGELOG.md de mitre-atlas/atlas-data conferidos em 06/12/2026"
     },
     {
       "id": "E005",
@@ -2200,7 +2200,7 @@
       "output": "ATLAS-latest.yaml e manifesto de versões",
       "priority": "P1",
       "status": "ativo",
-      "version": "conteúdo 2026.10 · 28/10/2026",
+      "version": "conteúdo 2026.11 · 27/11/2026 (formato v6.2.0)",
       "formats": [
         "YAML",
         "STIX",
@@ -2214,9 +2214,9 @@
       "archived": false,
       "license_api": "NOASSERTION",
       "pushed_at": "2026-10-28T22:54:41Z",
-      "latest_release": "v2026.10 · 2026-10-28",
-      "reviewed_on": "2026-11-11",
-      "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+      "latest_release": "v2026.11 · 2026-11-27",
+      "reviewed_on": "2026-12-06",
+      "verification": "Tag Git v2026.11 (Release v6.2.0, 27/11/2026) e dist/v6/ATLAS-2026.11.yaml conferidos em 06/12/2026"
     },
     {
       "id": "E080",
@@ -3033,9 +3033,9 @@
         "E001",
         "E113"
       ],
-      "notes": "FAQ: https://attack.mitre.org/resources/faq/",
-      "reviewed_on": "2026-10-22",
-      "verification": "Página da organização mitre-attack no GitHub e attack.mitre.org consultadas em 22/10/2026"
+      "notes": "FAQ: https://attack.mitre.org/resources/faq/ · Trainings oficiais (https://attack.mitre.org/resources/learn-more-about-attack/training/): CTI, Purple Teaming Fundamentals, ATT&CK Fundamentals, Adversary Emulation, Access Tokens Technical Primer, SOC Assessments, TTP-Based Threat Hunting and Detection Engineering e Detection Engineering. O curso de CTI usa vídeos no YouTube e camadas do Navigator sobre ATT&CK v8: conceitos valem, IDs e exemplos precisam ser conferidos na versão atual. Guias Get Started por papel: /resources/get-started/threat-intelligence, detections-and-analytics, adversary-emulation-and-red-teaming e assessment-and-engineering (materiais de 2018–2019).",
+      "reviewed_on": "2026-12-04",
+      "verification": "Páginas Learn More, Training (8 cursos), Training/CTI e os 4 guias Get Started de attack.mitre.org lidos em 04/12/2026 (rodapé: conteúdo v20.1, site v5.2.1)"
     },
     {
       "id": "E113",
