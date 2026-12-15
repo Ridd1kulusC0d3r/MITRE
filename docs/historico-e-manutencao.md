@@ -231,3 +231,12 @@ Varredura de `attack.mitre.org` e da [organização `mitre-attack`](https://gith
 | ATLAS (E004) e ATLAS Data (E079) | v2026.10 · 28/10/2026 | **v2026.11 · 27/11/2026**: 137 técnicas (+8), 98 subtécnicas (+6), 85 estudos de caso (+8), 50 entidades, 39 softwares |
 
 Mudanças que afetam quem mapeia por ID: técnicas de hardware e aceleradores (AML.T0150 a T0153 e AML.T0017.004), Poison AI Model (AML.T0147) e Embed Malicious Code in AI Artifacts (AML.T0148) separadas de AML.T0018, que passou a se chamar Manipulate AI Model Artifact; AML.T0067 virou LLM Response Components Manipulation. No formato v6.2.0 a plataforma Enterprise passou a se chamar Cyber e surgiram a plataforma Hardware e o tipo de estudo de caso Research.
+
+### Revisão incremental — 15/12/2026
+
+Fontes: [attack.mitre.org](https://attack.mitre.org/) (Updates, Resources, Data & Tools) e tags Git dos repositórios de `mitre-attack` (via `git ls-remote`; a listagem da organização não pôde ser lida pela API nesta execução). **Nenhuma ferramenta ou framework novo**: os 17 repositórios conhecidos da organização já estão no catálogo ou no histórico. ATT&CK continua em **v20.1** (05/11/2026), `mitreattack-python` em **6.4.1** (PyPI) e ATT&CK Data Model em v4.12.0 / v5.0.0-beta.3.
+
+| Item | Antes | Agora |
+|---|---|---|
+| Workbench TAXII Server (E030) | v2.0.1 | **v2.0.2** · 11/12/2026 (correção na materialização das versões mais recentes dos objetos) |
+| Workbench (E025) | v4.19.0 · v4.20.0-alpha.1 em desenvolvimento | v4.19.0 · **v4.20.0-beta.1** em desenvolvimento (14/12/2026) |
