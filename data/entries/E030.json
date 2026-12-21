@@ -13,7 +13,7 @@
   "output": "Intercâmbio de CTI",
   "priority": "P1",
   "status": "ativo",
-  "version": "v2.0.1 (tag)",
+  "version": "v2.0.2 (tag)",
   "formats": [
     "TAXII 2.1"
   ],
@@ -24,6 +24,6 @@
   "license_api": "Apache-2.0",
   "pushed_at": "2026-10-16T20:24:22Z",
   "latest_release": "v2.0.1 · 2026-06-17",
-  "reviewed_on": "2026-11-11",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+  "reviewed_on": "2026-12-21",
+  "verification": "Tag Git v2.0.2 conferida via git ls-remote em 21/12/2026 (commit de 11/12/2026, correção que materializa as versões mais recentes dos objetos)"
 }
