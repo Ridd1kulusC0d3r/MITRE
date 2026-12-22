@@ -1,0 +1,32 @@
+{
+  "id": "E142",
+  "name": "ISO/IEC 27001 Control Mappings",
+  "url": "https://ctid.mitre.org/projects/iso-27001-mappings/",
+  "origin": "MITRE / CTID",
+  "owner_type": "ctid",
+  "layer": "defesa",
+  "domains": [
+    "enterprise"
+  ],
+  "purpose": "Mapear os controles do Anexo A da ISO/IEC 27001:2022 para técnicas e subtécnicas do ATT&CK que eles ajudam a mitigar, com a justificativa de cada relação.",
+  "output": "Mapeamentos controle–técnica e camadas do Navigator para apoiar avaliação e tratamento de risco no SGSI",
+  "priority": "P2",
+  "status": "ativo",
+  "version": "publicado em 17/12/2026 · ISO 27001:2022 × ATT&CK v19.1",
+  "formats": [
+    "JSON",
+    "YAML",
+    "CSV",
+    "XLSX",
+    "STIX",
+    "Navigator layer"
+  ],
+  "relations": [
+    "E001",
+    "E024",
+    "E037"
+  ],
+  "notes": "Dos 93 controles do Anexo A, 44 estão no escopo, com 830 mapeamentos. A base é o ATT&CK v19.1, não a v20.1: confira IDs antes de cruzar com dados atuais. Mapeamento indica potencial de mitigação, não eficácia comprovada nem conformidade com a norma. Dados em ctid.mitre.org/mappings/external/iso/ (E037).",
+  "reviewed_on": "2026-12-22",
+  "verification": "Página do projeto, anúncio de 17/12/2026 e arquivo JSON do Mappings Explorer (830 relações do tipo mitigates, 93 controles) lidos em 22/12/2026"
+}
