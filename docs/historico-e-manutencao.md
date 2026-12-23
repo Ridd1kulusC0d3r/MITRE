@@ -231,3 +231,36 @@ Varredura de `attack.mitre.org` e da [organização `mitre-attack`](https://gith
 | ATLAS (E004) e ATLAS Data (E079) | v2026.10 · 28/10/2026 | **v2026.11 · 27/11/2026**: 137 técnicas (+8), 98 subtécnicas (+6), 85 estudos de caso (+8), 50 entidades, 39 softwares |
 
 Mudanças que afetam quem mapeia por ID: técnicas de hardware e aceleradores (AML.T0150 a T0153 e AML.T0017.004), Poison AI Model (AML.T0147) e Embed Malicious Code in AI Artifacts (AML.T0148) separadas de AML.T0018, que passou a se chamar Manipulate AI Model Artifact; AML.T0067 virou LLM Response Components Manipulation. No formato v6.2.0 a plataforma Enterprise passou a se chamar Cyber e surgiram a plataforma Hardware e o tipo de estudo de caso Research.
+
+### Revisão incremental — 22/12/2026
+
+Varredura de `attack.mitre.org`, `ctid.mitre.org` e das organizações `mitre-attack` (21 repositórios, nenhum novo), `center-for-threat-informed-defense` e `mitre` (só os 30 repositórios de atividade mais recente). ATT&CK segue em **v20.1** e o site em **v5.2.1**.
+
+| Item | Antes | Agora |
+|---|---|---|
+| ISO/IEC 27001 Control Mappings (E142) | — | **Novo**, publicado pelo CTID em 17/12/2026: 44 dos 93 controles do Anexo A no escopo e 830 mapeamentos, sobre o ATT&CK **v19.1** |
+| HDF Libraries (E143) | — | **Incluído**: esquemas, conversores e CLI do formato HDF, da equipe do SAF; `v3.9.0` |
+| Caldera for OT (E131) | 6 plugins | **10 plugins** desde 19/11/2026 (IEC 104, S7comm, OPC-UA e M-Bus, doados pela Palo Alto Networks); 9 deles atualizados para o ATT&CK for ICS v20 em 13/12/2026 (M-Bus não mudou) |
+| Workbench TAXII Server (E030) | v2.0.1 | **v2.0.2** (tag, commit de 11/12/2026) |
+| Workbench (E025) | v4.19.0 · v4.20.0-alpha.1 | v4.19.0 estável · **v4.20.0-beta.1** (commit de 14/12/2026) |
+
+Fontes: [projeto ISO/IEC 27001](https://ctid.mitre.org/projects/iso-27001-mappings/), [anúncio](https://ctid.mitre.org/blog/2026/12/17/iso-27001-mappings/), [dados](https://ctid.mitre.org/mappings/external/iso/), [hdf-libs](https://github.com/mitre/hdf-libs) e [caldera-ot](https://github.com/mitre/caldera-ot).
+
+### Revisão incremental — 23/12/2026
+
+Varredura de `attack.mitre.org`, `ctid.mitre.org`, `cwe.mitre.org`, `emb3d.mitre.org`, `d3fend.mitre.org` e das organizações `mitre-attack`, `center-for-threat-informed-defense`, `mitre-atlas` e `mitre` (nesta, os repositórios de atividade mais recente). Nenhum repositório novo na `mitre-attack`; ATT&CK segue em **v20.1**, o site em **v5.2.1** e nenhuma tag mudou desde 22/12/2026.
+
+| Item | Antes | Agora |
+|---|---|---|
+| CWE (E009) | 4.20 · 30/04/2026 | **5.1** · 16/12/2026, com o Top 25 de 2026; a 5.0 saiu em 28/10/2026 com o Schema 8.0 |
+| D3FEND (E002) | 1.6.0 · 31/08/2026 | **1.7.0** · 21/12/2026 (tag Git): ATT&CK v20.0, CWE 5.0 e OCSF 1.10 |
+| EMB3D (E005) | v2.0.2 · 01/06/2026 | **v2.1** · 07/12/2026: mapeamento ao Anexo I do Cyber Resilience Act |
+| Fight Fraud Framework (E045) | lançado em 09/04/2026 | **153 técnicas** (eram 123); v2.0 com mitigações prevista para o fim de janeiro de 2027 |
+| MITRE ACT (E144) | — | **Incluído**: processo de avaliação por risco e capacidade; templates ainda não publicados |
+
+Ações para quem consome os dados:
+
+- **CWE 5.x quebra parsers:** `Category` virou `Grouping` e o namespace XML passou a `http://cwe.mitre.org/cwe-8`. CWE-377, CWE-391 e CWE-613 foram descontinuadas; regras e relatórios que as citam precisam de revisão. `scripts/capec_xwalk.py` não lê o XML do CWE e não é afetado.
+- **D3FEND 1.7.0 ainda não está no site:** a API informa 1.6.0 e o arquivo de mapeamentos da 1.7.0 dá 404. `scripts/d3fend_xwalk.py` segue na 1.6.0 até a publicação.
+
+Fontes: [notícias do CWE em 2026](https://cwe.mitre.org/news/archives/news2026.html), [CHANGELOG do D3FEND](https://github.com/d3fend/d3fend-ontology/blob/1.7.0/CHANGELOG.md), [EMB3D](https://emb3d.mitre.org/), [F3, balanço do ano](https://ctid.mitre.org/blog/2026/12/21/f3-year-in-review/) e [MITRE ACT](https://act.mitre.org/).
