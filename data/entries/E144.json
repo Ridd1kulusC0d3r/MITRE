@@ -1,0 +1,19 @@
+{
+  "id": "E144",
+  "name": "MITRE ACT (Adaptive Cybersecurity Testing)",
+  "url": "https://act.mitre.org/",
+  "origin": "MITRE",
+  "owner_type": "mitre",
+  "layer": "maturidade",
+  "domains": [
+    "geral"
+  ],
+  "purpose": "Avaliar segurança por risco e capacidade, e não só por conformidade, combinando várias fontes de informação de risco.",
+  "output": "Declarações de risco rastreáveis e recomendações priorizadas para decisão",
+  "priority": "P2",
+  "status": "ativo",
+  "notes": "É um processo de avaliação, não uma ferramenta. Em 23/12/2026 a página de templates dizia que eles estarão disponíveis em breve, e o Agentic ACT (assistente com IA) está em desenvolvimento, previsto para 2027. A licença própria exige avisar a MITRE sobre o uso.",
+  "repo": "mitre/act",
+  "reviewed_on": "2026-12-23",
+  "verification": "Site act.mitre.org, documentação e LICENSE.md de mitre/act (commit de 18/12/2026) lidos em 23/12/2026"
+}

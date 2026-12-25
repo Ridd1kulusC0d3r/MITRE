@@ -14,7 +14,7 @@
   "output": "Taxonomia de causas de vulnerabilidades",
   "priority": "P2",
   "status": "ativo",
-  "version": "4.20 · 30/04/2026",
+  "version": "5.1 · 16/12/2026 (5.0 e Schema 8.0 em 28/10/2026)",
   "formats": [
     "XML",
     "CSV"
@@ -24,6 +24,7 @@
     "E010",
     "E002"
   ],
-  "reviewed_on": "2026-10-22",
-  "verification": "Fonte primária consultada; execução não testada; versão/estado por pesquisa web 22/10/2026"
+  "notes": "957 fraquezas na 5.1. O Schema 8.0 tem mudanças incompatíveis: Category virou Grouping e o namespace XML passou a cwe-8; revise parsers do cwec_latest. A 5.0 descontinuou CWE-377, CWE-391 e CWE-613 (sessão agora em CWE-1462 a CWE-1467). O Top 25 de 2026 é o primeiro a pontuar exploração (KEV e EPSS).",
+  "reviewed_on": "2026-12-23",
+  "verification": "Notícias de 28/10 e 16/12/2026, relatórios de diferenças 4.20→5.0 e 5.0→5.1 e cabeçalho do cwec_latest.xml (Version 5.1, 2026-12-16) lidos em 23/12/2026"
 }

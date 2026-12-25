@@ -14,7 +14,7 @@
   "output": "Consulta e filtragem do ATT&CK sem programação",
   "priority": "P2",
   "status": "ativo",
-  "version": "v20.1 · 05/11/2026",
+  "version": "v20.2 · 23/12/2026",
   "formats": [
     "Excel"
   ],
@@ -23,6 +23,6 @@
     "E026",
     "E028"
   ],
-  "reviewed_on": "2026-11-21",
-  "verification": "Página attack.mitre.org/resources/attack-data-and-tools/ lida em 20/11 e 21/11/2026: links para as planilhas enterprise-attack-v20.1 (inclusive por tipo de objeto)"
+  "reviewed_on": "2026-12-25",
+  "verification": "Página attack.mitre.org/resources/attack-data-and-tools/ lida em 25/12/2026: links para as planilhas enterprise-attack-v20.2 (inclusive por tipo de objeto); planilhas não abertas"
 }

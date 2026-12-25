@@ -13,16 +13,16 @@
   "output": "Cenários e hipóteses de fraude",
   "priority": "P2",
   "status": "ativo",
-  "version": "lançado em 09/04/2026",
+  "version": "153 técnicas (dez/2026) · v2.0 prevista para o fim de jan/2027",
   "relations": [
     "E001",
     "E076",
     "E139"
   ],
-  "notes": "Útil para clientes financeiros (Pix, mobile banking).",
+  "notes": "Útil para clientes financeiros (Pix, mobile banking). Lançado em 09/04/2026 com 123 técnicas; desde então, 39 adicionadas e 47 revisadas. A v2.0 deve trazer mitigações, com atualizações trimestrais a partir daí.",
   "archived": false,
   "license_api": "Apache-2.0",
   "pushed_at": "2026-11-13T21:26:29Z",
-  "reviewed_on": "2026-11-21",
-  "verification": "Fonte primária consultada; execução não testada; versão/estado por pesquisa web 22/10/2026"
+  "reviewed_on": "2026-12-23",
+  "verification": "Post do CTID de 21/12/2026 (MITRE F3: One Year in with One Fraud Framework) lido em 23/12/2026"
 }

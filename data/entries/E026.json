@@ -15,7 +15,7 @@
   "output": "Snapshots versionados de objetos e relações",
   "priority": "P1",
   "status": "ativo",
-  "version": "v20.1 · 05/11/2026",
+  "version": "v20.2 · 23/12/2026",
   "formats": [
     "STIX 2.1"
   ],
@@ -23,11 +23,11 @@
     "E001",
     "E028"
   ],
-  "notes": "Um bundle por versão (enterprise-attack-20.1.json) e um 'latest'; index.json lista coleções.",
+  "notes": "Um bundle por versão (enterprise-attack-20.2.json) e um 'latest'; index.json lista coleções.",
   "archived": false,
   "license_api": "NOASSERTION",
-  "pushed_at": "2026-11-05T16:45:25Z",
-  "latest_release": "v20.1 · 2026-11-05",
-  "reviewed_on": "2026-11-11",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+  "pushed_at": "2026-12-23T18:05:53Z",
+  "latest_release": "v20.2 · 2026-12-23",
+  "reviewed_on": "2026-12-25",
+  "verification": "Tag Git v20.2 (23/12/2026), index.json e os três bundles conferidos em 25/12/2026"
 }

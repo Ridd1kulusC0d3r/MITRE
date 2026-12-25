@@ -1,0 +1,27 @@
+{
+  "id": "E143",
+  "name": "HDF Libraries",
+  "url": "https://github.com/mitre/hdf-libs",
+  "origin": "MITRE",
+  "owner_type": "mitre",
+  "layer": "conformidade",
+  "domains": [
+    "enterprise"
+  ],
+  "purpose": "Normalizar resultados de ferramentas de segurança no Heimdall Data Format (HDF): esquemas, conversores, validadores, comparação e a CLI hdf-cli.",
+  "output": "Resultados em HDF JSON e bibliotecas TypeScript e Go",
+  "priority": "P2",
+  "status": "ativo",
+  "version": "v3.9.0 (tag)",
+  "formats": [
+    "HDF JSON"
+  ],
+  "relations": [
+    "E015",
+    "E016",
+    "E017"
+  ],
+  "notes": "Mais de 40 conversores segundo o README (Nessus, XCCDF, OSCAL, SARIF, Grype etc.). No npm, a dist-tag latest de @mitre/hdf-converters aponta para 2.15.0; a 3.9.0 está em stable, então fixe a versão. Licença Apache-2.0.",
+  "reviewed_on": "2026-12-22",
+  "verification": "README, CHANGELOG, tag Git v3.9.0 e dist-tags do npm conferidos em 22/12/2026; não instalado nem executado"
+}
