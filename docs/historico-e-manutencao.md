@@ -264,3 +264,25 @@ Ações para quem consome os dados:
 - **D3FEND 1.7.0 ainda não está no site:** a API informa 1.6.0 e o arquivo de mapeamentos da 1.7.0 dá 404. `scripts/d3fend_xwalk.py` segue na 1.6.0 até a publicação.
 
 Fontes: [notícias do CWE em 2026](https://cwe.mitre.org/news/archives/news2026.html), [CHANGELOG do D3FEND](https://github.com/d3fend/d3fend-ontology/blob/1.7.0/CHANGELOG.md), [EMB3D](https://emb3d.mitre.org/), [F3, balanço do ano](https://ctid.mitre.org/blog/2026/12/21/f3-year-in-review/) e [MITRE ACT](https://act.mitre.org/).
+
+### Revisão incremental — 25/12/2026
+
+Varredura de `attack.mitre.org`, `ctid.mitre.org` e das organizações `mitre-attack`, `center-for-threat-informed-defense`, `mitre-atlas`, `d3fend` e `mitre` (nesta, só os repositórios mais recentes). **Nenhuma ferramenta ou framework novo**; três fontes de dados centrais publicaram versão em 23/12/2026.
+
+| Item | Antes | Agora |
+|---|---|---|
+| ATT&CK (E001, E026, E027, E111, E115, E116, E117, E136) | v20.1 · 05/11/2026 | **v20.2** · 23/12/2026 |
+| mitreattack-python (E028) | 6.4.1 | **6.5.0** · 23/12/2026 (PyPI), com suporte à v20.2 |
+| ATT&CK Website (E075) | v5.2.1 | **v5.2.2** · 22/12/2026 (CHANGELOG) |
+| ATLAS (E004) e ATLAS Data (E079) | 2026.11 | **2026.12** · 23/12/2026: 17 táticas (+1), 141 técnicas (+4), 99 subtécnicas (+1) e 41 softwares (+2) |
+
+O que muda para quem consome os dados:
+
+- **ATT&CK v20.2 só acrescenta CTI.** Entraram ARTEX (S9069, framework ofensivo com agentes de IA), VAPOR PANDA (G1060), a campanha contra sistemas de refrigeração na França (C0067, Enterprise e ICS) e a intrusão no Hugging Face por agentes de IA (C0068). Nenhuma técnica, mitigação, Detection Strategy ou Analytic mudou em relação à v20.1.
+- **CyberAv3ngers (G1027)** passou a constar também em Enterprise, e 17 relações do grupo com técnicas saíram do bundle ICS. Refaça camadas e relatórios que o usam.
+- **ATLAS 2026.12 muda táticas.** Defense Evasion (AML.TA0007) agora se chama Stealth e surgiu Defense Impairment (AML.TA0016), para onde foram AML.T0054, T0076, T0081 e T0094. Prompt Injection: Triggered virou AI Agent Activation (AML.T0157).
+- **Scripts:** o padrão de `scripts/attack_dump.py`, `capec_xwalk.py`, `d3fend_xwalk.py` e `fetch_all.sh` ainda é a v20.1. Como as técnicas não mudaram, isso só afeta consultas a grupos, software e campanhas; informe a versão 20.2 nesses casos.
+
+D3FEND: o site continua servindo a 1.6.0 e o arquivo de mapeamentos (JSON) da 1.7.0 ainda dá 404.
+
+Fontes: [notas da v20.2](https://attack.mitre.org/resources/updates/), [attack-stix-data](https://github.com/mitre-attack/attack-stix-data), [mitreattack-python no PyPI](https://pypi.org/project/mitreattack-python/6.5.0/) e [CHANGELOG do ATLAS](https://github.com/mitre-atlas/atlas-data/blob/main/CHANGELOG.md).

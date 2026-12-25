@@ -12,7 +12,7 @@
   "output": "ATLAS-latest.yaml e manifesto de versões",
   "priority": "P1",
   "status": "ativo",
-  "version": "conteúdo 2026.11 · 27/11/2026 (formato v6.2.0)",
+  "version": "conteúdo 2026.12 · 23/12/2026 (formato v6.2.0)",
   "formats": [
     "YAML",
     "STIX",
@@ -25,8 +25,8 @@
   "notes": "dist/ATLAS.yaml está depreciado; use dist/ATLAS-latest.yaml ou o arquivo versionado em dist/v6/. O repositório atlas-navigator-data foi depreciado: STIX e camadas do Navigator passaram a sair daqui.",
   "archived": false,
   "license_api": "NOASSERTION",
-  "pushed_at": "2026-10-28T22:54:41Z",
-  "latest_release": "v2026.11 · 2026-11-27",
-  "reviewed_on": "2026-12-06",
-  "verification": "Tag Git v2026.11 (Release v6.2.0, 27/11/2026) e dist/v6/ATLAS-2026.11.yaml conferidos em 06/12/2026"
+  "pushed_at": "2026-12-23T17:11:41Z",
+  "latest_release": "v2026.12 · 2026-12-23",
+  "reviewed_on": "2026-12-25",
+  "verification": "Tag Git v2026.12 e dist/v6/ATLAS-2026.12.yaml conferidos em 25/12/2026"
 }
