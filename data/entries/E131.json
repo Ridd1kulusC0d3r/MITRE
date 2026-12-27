@@ -9,18 +9,19 @@
     "ics-ot"
   ],
   "purpose": "Estender o Caldera a ambientes OT com plugins de protocolo industrial, alinhados ao ATT&CK for ICS.",
-  "output": "Plugins por protocolo, reunidos como submódulos Git",
+  "output": "Plugins por protocolo (BACnet, Modbus, DNP3, PROFINET, IEC 61850, GEMS, IEC 104, S7comm, OPC-UA e M-Bus), reunidos como submódulos Git",
   "priority": "P2",
   "status": "ativo",
+  "version": "10 plugins · 9 atualizados para o ATT&CK for ICS v20 em 13/12/2026",
   "relations": [
     "E013",
     "E115"
   ],
-  "notes": "Clonar com --recursive e habilitar cada plugin na configuração do Caldera. Usar só em laboratório isolado e autorizado: comandos em protocolo industrial têm risco físico. Licença Apache-2.0 (arquivo LICENSE).",
+  "notes": "Clonar com --recursive e habilitar cada plugin na configuração do Caldera. Usar só em laboratório isolado e autorizado: comandos em protocolo industrial têm risco físico. IEC 104, S7comm, OPC-UA e M-Bus, incluídos em 19/11/2026, foram doados pela Palo Alto Networks e não são mantidos pela MITRE. Licença Apache-2.0 (arquivo LICENSE).",
   "repo": "mitre/caldera-ot",
   "archived": false,
   "license_api": "Apache-2.0",
   "pushed_at": "2026-11-14T20:50:27Z",
-  "reviewed_on": "2026-11-11",
-  "verification": "README e metadados do repositório consultados em 11/11/2026; não instalado nem executado."
+  "reviewed_on": "2026-12-22",
+  "verification": "README, .gitmodules (10 submódulos), histórico Git até 13/12/2026 e tags dos plugins doados conferidos em 22/12/2026; não instalado nem executado"
 }

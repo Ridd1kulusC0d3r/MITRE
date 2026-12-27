@@ -12,7 +12,7 @@
   "output": "Cenários OT com técnicas, ativos e mitigações",
   "priority": "P1",
   "status": "ativo",
-  "version": "v20.1 · 05/11/2026",
+  "version": "v20.2 · 23/12/2026",
   "formats": [
     "STIX 2.1"
   ],
@@ -22,7 +22,7 @@
     "E002",
     "E006"
   ],
-  "notes": "v20: 12 táticas, 78 técnicas, 26 subtécnicas, 18 Assets, 106 Detection Strategies, 302 Analytics. Subtécnicas existem desde a v19.",
-  "reviewed_on": "2026-11-11",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+  "notes": "v20.2: 12 táticas, 78 técnicas, 26 subtécnicas, 18 Assets, 104 Detection Strategies, 300 Analytics. Subtécnicas existem desde a v19. A v20.2 incluiu a campanha C0067 e removeu 17 relações do CyberAv3ngers (G1027) com técnicas; refaça camadas desse grupo.",
+  "reviewed_on": "2026-12-25",
+  "verification": "Bundles STIX 20.1 e 20.2 de attack-stix-data comparados em 25/12/2026"
 }
