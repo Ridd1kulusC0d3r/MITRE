@@ -1,0 +1,21 @@
+{
+  "id": "E146",
+  "name": "MITRE SAF Skills",
+  "url": "https://github.com/mitre/mitre-saf-skills",
+  "origin": "MITRE",
+  "owner_type": "mitre",
+  "layer": "conformidade",
+  "domains": [
+    "enterprise"
+  ],
+  "purpose": "Dar a agentes de código instruções da equipe do SAF para escrever e revisar controles InSpec e conduzir o desenvolvimento.",
+  "output": "Skills no formato aberto Agent Skills",
+  "priority": "P2",
+  "status": "ativo",
+  "relations": [
+    "E015"
+  ],
+  "notes": "São 12 skills no repositório; só profile-development-rubric trata de InSpec e conformidade, as demais são de fluxo de desenvolvimento. O README cita a skill research, que não está na pasta skills/. Uma skill instrui o agente: leia o conteúdo antes de instalar. Licença Apache-2.0.",
+  "reviewed_on": "2026-12-27",
+  "verification": "README, LICENSE e pasta skills/ lidos em 27/12/2026; primeiro commit em 25/06/2026 e último em 16/12/2026; sem tags; não instalado"
+}

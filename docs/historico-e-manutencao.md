@@ -286,3 +286,21 @@ O que muda para quem consome os dados:
 D3FEND: o site continua servindo a 1.6.0 e o arquivo de mapeamentos (JSON) da 1.7.0 ainda dá 404.
 
 Fontes: [notas da v20.2](https://attack.mitre.org/resources/updates/), [attack-stix-data](https://github.com/mitre-attack/attack-stix-data), [mitreattack-python no PyPI](https://pypi.org/project/mitreattack-python/6.5.0/) e [CHANGELOG do ATLAS](https://github.com/mitre-atlas/atlas-data/blob/main/CHANGELOG.md).
+
+### Revisão incremental — 27/12/2026
+
+Varredura de `attack.mitre.org`, `ctid.mitre.org` e das organizações `mitre-attack` (21 repositórios, nenhum novo), `center-for-threat-informed-defense`, `mitre-atlas` e `mitre` (nesta, só os 30 repositórios mais recentes de 609). ATT&CK segue em **v20.2** e ATLAS em **2026.12**.
+
+| Item | Antes | Agora |
+|---|---|---|
+| SAFBox (E145) | — | **Incluído**: máquina virtual com Heimdall, Vulcan, SAF CLI e CINC Auditor. Repositório iniciado em 10/10/2026; ainda sem imagem pronta |
+| MITRE SAF Skills (E146) | — | **Incluído**: 12 skills para agentes de código, uma delas para escrever controles InSpec |
+| TIR (E147) | — | **Incluído**: aplicação web que reúne resultados STIG, SRG e SCTM por sistema; `v0.10.4` |
+| pySigma e sigma-cli (E089) | 2.1.0 · 4.0.0 | **2.5.0** (15/12/2026) · **4.2.0** (13/12/2026) |
+
+Para acompanhar, ainda sem publicação:
+
+- **Top ATT&CK Techniques (E036):** a branch `am-calculator-update` recebeu em 24/12/2026 dados novos, metodologia revisada e uma lista de dez técnicas de ameaça interna. A versão publicada continua a v2.0.0.
+- **D3FEND (E002):** o site ainda serve a 1.6.0; o arquivo de mapeamentos (JSON) da 1.7.0 dá 404.
+
+Fontes: [SAFBox](https://github.com/mitre/safbox), [MITRE SAF Skills](https://github.com/mitre/mitre-saf-skills), [TIR](https://github.com/mitre/tir), [pySigma](https://pypi.org/project/pySigma/) e [sigma-cli](https://pypi.org/project/sigma-cli/) no PyPI e [Top ATT&CK Techniques](https://github.com/center-for-threat-informed-defense/top-attack-techniques).

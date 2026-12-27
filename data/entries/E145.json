@@ -1,0 +1,24 @@
+{
+  "id": "E145",
+  "name": "SAFBox",
+  "url": "https://github.com/mitre/safbox",
+  "origin": "MITRE",
+  "owner_type": "mitre",
+  "layer": "conformidade",
+  "domains": [
+    "enterprise"
+  ],
+  "purpose": "Montar uma máquina virtual com as ferramentas do SAF já integradas (Heimdall, Vulcan, SAF CLI, CINC Auditor e Ansible) para avaliar e endurecer hosts.",
+  "output": "Template de VM no Proxmox (RHEL 10 ou derivado) com os serviços do SAF",
+  "priority": "P2",
+  "status": "ativo",
+  "relations": [
+    "E015",
+    "E016",
+    "E017",
+    "E018"
+  ],
+  "notes": "Sem release, tag ou imagem para baixar em 27/12/2026: é preciso construir o template com Packer e Ansible. O README avisa que a VM não vem totalmente endurecida nem com disco cifrado. Licença Apache-2.0; os componentes incluídos mantêm as próprias licenças.",
+  "reviewed_on": "2026-12-27",
+  "verification": "README, LICENSE e guia de implantação lidos em 27/12/2026; página de releases vazia; último commit em 10/12/2026; não construído nem executado"
+}
