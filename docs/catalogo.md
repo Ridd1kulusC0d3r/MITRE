@@ -4,7 +4,7 @@
 
 [← Início](../README.md) · [Explorador interativo](../index.html) · [Crosswalks](crosswalks.md) · [Novidades 2026](novidades-2026.md) · [Histórico](historico-e-manutencao.md)
 
-Revisão: **2026-12-06** · **138 entradas** (frameworks, ferramentas, dados, padrões e publicações). P1 = comece aqui; P2 = aprofunde por necessidade. Não é ranking de mercado.
+Revisão: **2026-12-09** · **138 entradas** (frameworks, ferramentas, dados, padrões e publicações). P1 = comece aqui; P2 = aprofunde por necessidade. Não é ranking de mercado.
 
 **Legenda.** Origem: 🟦 MITRE oficial · 🟩 MITRE CTID · 🟪 Colaboração MITRE · 🟫 Fundação aberta (código MITRE doado) · ⬛ Governo · ⬜ Organismo de padrão · 🟨 Comunidade · 🟧 Fornecedor · ◻️ Outro  
 Status: ✅ Ativo · ⏸️ Baixa atividade · 🧊 Parado · ❔ Não verificado
@@ -217,7 +217,7 @@ Status: ✅ Ativo · ⏸️ Baixa atividade · 🧊 Parado · ❔ Não verificad
 | ⏸️ | **[ATLAS Arsenal (plugin CALDERA)](https://github.com/mitre-atlas/arsenal)** `E125` | 🟦 MITRE ATLAS | Estudar emulação de comportamentos ATLAS em sistemas de aprendizado de máquina. | — | IA | P2 |
 | 🧊 | **[ATT&CK Arsenal](https://github.com/mitre-attack/attack-arsenal)** `E108` | 🟦 MITRE | Recursos de red team e emulação publicados pela equipe ATT&CK. | — | Enterprise | P2 |
 | ✅ | **[ATT&CK Evaluations](https://evals.mitre.org/)** `E014` | 🟦 MITRE | Examinar avaliações públicas e suas metodologias. | Enterprise 2025 (ER7) | Enterprise, Cloud | P2 |
-| ✅ | **[Caldera for OT](https://github.com/mitre/caldera-ot)** `E131` | 🟦 MITRE | Estender o Caldera a ambientes OT com plugins de protocolo industrial, alinhados ao ATT&CK for ICS. | — | ICS/OT | P2 |
+| ✅ | **[Caldera for OT](https://github.com/mitre/caldera-ot)** `E131` | 🟦 MITRE | Estender o Caldera a ambientes OT com plugins de protocolo industrial, alinhados ao ATT&CK for ICS. | 10 plugins (submódulos em 19/11/2026) | ICS/OT | P2 |
 | ✅ | **[Caldera MCP (plugin)](https://github.com/mitre/mcp)** `E130` | 🟦 MITRE | Operar o Caldera por conversa: criar abilities e adversários, converter relatórios de CTI em STIX 2.1 e planejar e executar emulação com LLM apoiado em ferramentas MCP. | — | Enterprise, IA | P2 |
 | ✅ | **[Infection Monkey](https://github.com/guardicore/monkey)** `E093` | 🟧 Akamai (Guardicore) | Simular movimentação lateral e gerar relatório por técnica. | v2.3.0 (tag) | Enterprise | P2 |
 | ⏸️ | **[Micro Emulation Plans](https://github.com/center-for-threat-informed-defense/adversary_emulation_library/tree/master/micro_emulation_plans)** `E080` | 🟩 MITRE / CTID | Emular comportamentos compostos curtos, sem uma campanha inteira. | — | Enterprise | P2 |
@@ -238,7 +238,7 @@ Status: ✅ Ativo · ⏸️ Baixa atividade · 🧊 Parado · ❔ Não verificad
 - **ATLAS Arsenal (plugin CALDERA)** — entrega: Referência de cenários e abilities para laboratório. Não confundir com ATT&CK Arsenal. Último push consultado: 2023; documentação cita dependências antigas. Compatibilidade atual não testada. ↔ ATLAS, Apache Caldera.
 - **ATT&CK Arsenal** — entrega: Referência histórica de emulação. Sem atualização desde abr/2021. Fontes divergem sobre o arquivamento (listagem da org vs. checagem de 23/10/2026); confirme na página do repositório. Prefira Adversary Emulation Library e Apache Caldera. ↔ Adversary Emulation Library, Apache Caldera.
 - **ATT&CK Evaluations** — entrega: Evidência contextual de capacidade; não ranking universal. Edição 2026 usa a métrica TES (DQI + PQI). Não é ranking universal. ↔ ATT&CK, Adversary Emulation Library.
-- **Caldera for OT** — entrega: Plugins por protocolo, reunidos como submódulos Git. Clonar com --recursive e habilitar cada plugin na configuração do Caldera. Usar só em laboratório isolado e autorizado: comandos em protocolo industrial têm risco físico. Licença Apache-2.0 (arquivo LICENSE). ↔ Apache Caldera, ATT&CK for ICS.
+- **Caldera for OT** — entrega: Plugins por protocolo (BACnet, Modbus, DNP3, PROFINET, IEC 61850, GEMS, IEC 104, S7comm, OPC-UA e M-Bus), reunidos como submódulos Git. Clonar com --recursive e habilitar cada plugin na configuração do Caldera. Usar só em laboratório isolado e autorizado: comandos em protocolo industrial têm risco físico. Os plugins IEC 104 (com payloads em mitre/iec104-payloads, GPL-3.0), S7comm, OPC-UA e M-Bus, todos v1.0.0 de 19/11/2026, foram doados pela Palo Alto Networks e não são mantidos pela MITRE: habilidades e dependências ficam congeladas como entregues. Licença Apache-2.0 (arquivo LICENSE). ↔ Apache Caldera, ATT&CK for ICS.
 - **Caldera MCP (plugin)** — entrega: Abilities, perfis de adversário e bundles STIX gerados por LLM, com transcrição para revisão. O README descreve três fluxos: Author, Upload CTI e Plan and Execute. Conteúdo gerado por LLM e execução automatizada exigem revisão humana e ambiente autorizado. Licença Apache-2.0 (arquivo LICENSE). ↔ Apache Caldera, ATT&CK, STIX.
 - **Infection Monkey** — entrega: Relatório de exposição mapeado ao ATT&CK. ↔ ATT&CK.
 - **Micro Emulation Plans** — entrega: Execução focada com eventos esperados. ↔ Adversary Emulation Library, Apache Caldera.
