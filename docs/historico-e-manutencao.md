@@ -231,3 +231,9 @@ Varredura de `attack.mitre.org` e da [organização `mitre-attack`](https://gith
 | ATLAS (E004) e ATLAS Data (E079) | v2026.10 · 28/10/2026 | **v2026.11 · 27/11/2026**: 137 técnicas (+8), 98 subtécnicas (+6), 85 estudos de caso (+8), 50 entidades, 39 softwares |
 
 Mudanças que afetam quem mapeia por ID: técnicas de hardware e aceleradores (AML.T0150 a T0153 e AML.T0017.004), Poison AI Model (AML.T0147) e Embed Malicious Code in AI Artifacts (AML.T0148) separadas de AML.T0018, que passou a se chamar Manipulate AI Model Artifact; AML.T0067 virou LLM Response Components Manipulation. No formato v6.2.0 a plataforma Enterprise passou a se chamar Cyber e surgiram a plataforma Hardware e o tipo de estudo de caso Research.
+
+### Revisão incremental — 09/12/2026
+
+Varredura de `attack.mitre.org` (menu Resources, ATT&CK Data & Tools e `CHANGELOG.md` do site) e das organizações `mitre-attack` (20 repositórios na busca, mais `caret`), `mitre-atlas` e `center-for-threat-informed-defense`: **nenhum repositório novo** nelas e nenhuma tag nova (`git ls-remote`) em Navigator `v5.3.2`, Workbench `v4.19.0` (`v4.20.0-alpha.1`), REST API `v4.26.1` (`v4.27.0-alpha.2`), TAXII Server `v2.0.1`, `attack-stix-data` `v20.1`, ATT&CK Data Model (`v5.0.0-beta.3`; npm `latest` 4.10.1, `next` 4.12.0) e ATLAS Data `v2026.11`. `mitreattack-python` segue em **6.4.1** no PyPI; ATT&CK em **v20.1** e o site em **v5.2.1**.
+
+Única novidade, na organização `mitre`: o **Caldera for OT (E131)** passou de 6 para **10 plugins** em 19/11/2026. Os novos são IEC 104 (com binários em `mitre/iec104-payloads`), S7comm, OPC-UA e M-Bus, todos `v1.0.0`, doados pela Palo Alto Networks e **não mantidos pela MITRE**: habilidades e dependências ficam congeladas como entregues. Os repositórios `cisco-ios-xe-*-stig-baseline` (perfis InSpec do SAF) e `ESCAN` (gêmeo digital de espectro), criados no mesmo período, não entraram por não serem ferramentas de defesa informada por ameaças.
