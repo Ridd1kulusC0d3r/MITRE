@@ -15,7 +15,7 @@
   "output": "Integração compatível com consumidores STIX 2.0",
   "priority": "P1",
   "status": "ativo",
-  "version": "tag ATT&CK-v20.1",
+  "version": "tag ATT&CK-v20.2",
   "formats": [
     "STIX 2.0"
   ],
@@ -27,7 +27,7 @@
   "archived": false,
   "license_api": "NOASSERTION",
   "pushed_at": "2026-11-05T16:33:31Z",
-  "latest_release": "ATT&CK-v20.1 · 2026-11-05",
-  "reviewed_on": "2026-11-11",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+  "latest_release": "ATT&CK-v20.2 · 2026-12-23",
+  "reviewed_on": "2026-12-25",
+  "verification": "Tag Git ATT&CK-v20.2 (commit 136ba75, de 23/12/2026) conferida em 25/12/2026"
 }

@@ -12,7 +12,7 @@
   "output": "Cenários mobile e requisitos de telemetria",
   "priority": "P2",
   "status": "ativo",
-  "version": "v20.1 · 05/11/2026",
+  "version": "v20.2 · 23/12/2026",
   "formats": [
     "STIX 2.1"
   ],
@@ -20,7 +20,7 @@
     "E001",
     "E003"
   ],
-  "notes": "v20: 12 táticas, 78 técnicas, 47 subtécnicas, 124 Detection Strategies, 211 Analytics. Relevante para fraude em mobile banking.",
-  "reviewed_on": "2026-11-11",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+  "notes": "v20.2 (sem mudança de conteúdo desde a v20.1): 12 táticas, 78 técnicas, 47 subtécnicas, 125 Detection Strategies, 213 Analytics. Relevante para fraude em mobile banking.",
+  "reviewed_on": "2026-12-25",
+  "verification": "Bundles STIX 20.1 e 20.2 de attack-stix-data comparados em 25/12/2026"
 }

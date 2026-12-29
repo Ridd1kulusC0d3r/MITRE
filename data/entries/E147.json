@@ -1,0 +1,24 @@
+{
+  "id": "E147",
+  "name": "TIR (Test Ingest Repository)",
+  "url": "https://github.com/mitre/tir",
+  "origin": "MITRE",
+  "owner_type": "mitre",
+  "layer": "conformidade",
+  "domains": [
+    "enterprise"
+  ],
+  "purpose": "Reunir em uma aplicação web os dados de conformidade de um sistema (STIG, SRG e SCTM) vindos de várias ferramentas de teste.",
+  "output": "Histórico de resultados por sistema e exportação dos dados de conformidade",
+  "priority": "P2",
+  "status": "ativo",
+  "version": "v0.10.4 (tag)",
+  "relations": [
+    "E015",
+    "E018",
+    "E019"
+  ],
+  "notes": "Versão 0.x e sem release publicada, só a tag Git. Usa SQLite ou Postgres. Licença Apache-2.0.",
+  "reviewed_on": "2026-12-27",
+  "verification": "README, LICENSE, package.json e tag Git v0.10.4 (13/12/2026) conferidos em 27/12/2026; último commit em 15/12/2026; não instalado nem executado"
+}

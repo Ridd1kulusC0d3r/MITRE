@@ -13,11 +13,12 @@
   "output": "Modelo de ameaças de dispositivo",
   "priority": "P1",
   "status": "ativo",
-  "version": "v2.0.2 · 01/06/2026",
+  "version": "v2.1 · 07/12/2026",
   "relations": [
     "E006",
     "E009"
   ],
-  "reviewed_on": "2026-11-21",
-  "verification": "Seção \"What's New\" de emb3d.mitre.org lida em 21/11/2026: v2.0.2 de 01/06/2026 (URLs compartilháveis no Properties Mapper); v2.0 de 22/04/2025"
+  "notes": "A v2.1 mapeia mitigações ao Anexo I do Cyber Resilience Act (CRA) da União Europeia, com matriz cláusula–mitigação. O mapeamento apoia a análise; não comprova conformidade.",
+  "reviewed_on": "2026-12-23",
+  "verification": "Seção What's New de emb3d.mitre.org e commit de 07/12/2026 em mitre/emb3d lidos em 23/12/2026"
 }
