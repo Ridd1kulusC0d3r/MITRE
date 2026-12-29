@@ -14,7 +14,7 @@
   "output": "Evidência de exercícios e validação",
   "priority": "P1",
   "status": "ativo",
-  "version": "5.3.0 (tag)",
+  "version": "5.3.0 (tag) · 5.4.0-rc4 em teste (28/12/2026)",
   "formats": [
     "YAML"
   ],
@@ -24,12 +24,12 @@
     "E080",
     "E002"
   ],
-  "notes": "Doado à Apache Software Foundation: Apache Caldera (Incubating), repo apache/caldera.",
+  "notes": "Doado à Apache Software Foundation: Apache Caldera (Incubating), repo apache/caldera. A 5.4.0-rc4 pede Python 3.11+ e Node.js 22.12+ e leva os plugins para /api/v2; é candidata, não versão final.",
   "repo": "apache/caldera",
   "archived": false,
   "license_api": "Apache-2.0",
   "pushed_at": "2026-10-12T19:16:34Z",
   "latest_release": "5.3.0 · 2025-04-24",
-  "reviewed_on": "2026-10-22",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 22/10/2026"
+  "reviewed_on": "2026-12-29",
+  "verification": "Tags Git e README da 5.4.0-rc4 lidos em 29/12/2026; na página de releases, a 5.3.0 segue como a mais recente"
 }

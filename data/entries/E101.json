@@ -12,7 +12,7 @@
   "output": "Linha do tempo de DFIR com técnicas ATT&CK",
   "priority": "P1",
   "status": "ativo",
-  "version": "v4.4.0 (tag)",
+  "version": "v4.6.1 (tag)",
   "formats": [
     "Rust",
     "CSV",
@@ -26,6 +26,6 @@
   "license_api": "AGPL-3.0",
   "pushed_at": "2026-11-10T12:24:39Z",
   "latest_release": "v4.4.0 · 2026-11-10",
-  "reviewed_on": "2026-11-11",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+  "reviewed_on": "2026-12-29",
+  "verification": "Tag Git v4.6.1 lida em 29/12/2026 (commit de 26/12/2026)"
 }
