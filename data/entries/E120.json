@@ -13,7 +13,7 @@
   "output": "Teste repetível com correlação entre execução e evidência",
   "priority": "P1",
   "status": "ativo",
-  "version": "v1.5.0 (tag)",
+  "version": "v1.5.1 (tag)",
   "relations": [
     "E090",
     "E063",
@@ -25,6 +25,6 @@
   "license_api": "Apache-2.0",
   "pushed_at": "2026-11-16T20:09:22Z",
   "latest_release": "v1.5.0 · 2026-09-09",
-  "reviewed_on": "2026-11-21",
-  "verification": "Tag Git conferida via git ls-remote em 21/11/2026; último commit da branch padrão em 16/11/2026"
+  "reviewed_on": "2026-12-29",
+  "verification": "Tag Git v1.5.1 lida em 29/12/2026 (commit de 25/11/2026)"
 }

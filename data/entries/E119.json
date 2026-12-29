@@ -13,7 +13,7 @@
   "output": "Campanha de validação e registro de lacunas",
   "priority": "P1",
   "status": "ativo",
-  "version": "3.261118.0 (tag)",
+  "version": "3.261221.0 (tag)",
   "relations": [
     "E059",
     "E031",
@@ -25,6 +25,6 @@
   "license_api": "NOASSERTION",
   "pushed_at": "2026-11-16T21:04:21Z",
   "latest_release": "3.261116.1 · 2026-11-16",
-  "reviewed_on": "2026-11-21",
-  "verification": "Tag Git conferida via git ls-remote em 21/11/2026; último commit da branch padrão em 21/11/2026"
+  "reviewed_on": "2026-12-29",
+  "verification": "Tag Git 3.261221.0 lida em 29/12/2026 (commit de 21/12/2026)"
 }

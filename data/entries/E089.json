@@ -13,18 +13,18 @@
   "output": "Regras na linguagem do SIEM com pipeline de campos",
   "priority": "P1",
   "status": "ativo",
-  "version": "pySigma 2.1.0 · 09/11/2026 · sigma-cli 4.0.0 · 28/10/2026 (PyPI)",
+  "version": "pySigma 2.5.0 · 15/12/2026 · sigma-cli 4.2.0 · 13/12/2026 (PyPI)",
   "formats": [
     "Python"
   ],
   "relations": [
     "E057"
   ],
-  "notes": "sigma-cli mudou de versão principal (3.x → 4.0.0): teste pipelines e backends antes de atualizar em produção.",
+  "notes": "sigma-cli mudou de versão principal (3.x → 4.0.0) em 28/10/2026: teste pipelines e backends antes de atualizar em produção. A sigma-cli 4.2.0 exige pySigma 2.4.0 ou superior, abaixo da 3.0.",
   "archived": false,
   "license_api": "LGPL-2.1",
   "pushed_at": "2026-11-15T11:33:14Z",
   "latest_release": "v2.1.0 · 2026-11-09",
-  "reviewed_on": "2026-11-11",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+  "reviewed_on": "2026-12-27",
+  "verification": "Versões, datas e dependências conferidas no PyPI em 27/12/2026"
 }
