@@ -109,6 +109,8 @@ Curadoria independente com resumos e scripts próprios. Os arquivos em `crosswal
 
 ## Registro de revisões incrementais
 
+Revisão mais recente em arquivo próprio: [29/12/2026](novas-referencias-2026-12-29.md), com o Caldera 5.4.0-rc4 e versões de sete ferramentas.
+
 Revisões diárias feitas em branches que não chegaram a ser mescladas e foram consolidadas em 11/11/2026. Cada bloco descreve o que se sabia **naquela data**; o estado atual está no catálogo.
 
 ### Inventário da organização mitre-attack — 03/11/2026

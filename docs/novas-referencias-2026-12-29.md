@@ -1,5 +1,7 @@
 # Revisão incremental — 29/12/2026
 
+[← Início](../README.md) · [Catálogo](catalogo.md) · [Histórico](historico-e-manutencao.md)
+
 Varredura de `attack.mitre.org`, `ctid.mitre.org` e das organizações `mitre-attack` (21 repositórios, nenhum novo), `center-for-threat-informed-defense` e `mitre` (nesta, só os 30 repositórios mais recentes de 609). **Nenhuma ferramenta ou framework novo.** ATT&CK segue em v20.2.
 
 | Item | Antes | Agora |
