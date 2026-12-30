@@ -237,3 +237,17 @@ Mudanças que afetam quem mapeia por ID: técnicas de hardware e aceleradores (A
 Varredura de `attack.mitre.org` (menu Resources, ATT&CK Data & Tools e `CHANGELOG.md` do site) e das organizações `mitre-attack` (20 repositórios na busca, mais `caret`), `mitre-atlas` e `center-for-threat-informed-defense`: **nenhum repositório novo** nelas e nenhuma tag nova (`git ls-remote`) em Navigator `v5.3.2`, Workbench `v4.19.0` (`v4.20.0-alpha.1`), REST API `v4.26.1` (`v4.27.0-alpha.2`), TAXII Server `v2.0.1`, `attack-stix-data` `v20.1`, ATT&CK Data Model (`v5.0.0-beta.3`; npm `latest` 4.10.1, `next` 4.12.0) e ATLAS Data `v2026.11`. `mitreattack-python` segue em **6.4.1** no PyPI; ATT&CK em **v20.1** e o site em **v5.2.1**.
 
 Única novidade, na organização `mitre`: o **Caldera for OT (E131)** passou de 6 para **10 plugins** em 19/11/2026. Os novos são IEC 104 (com binários em `mitre/iec104-payloads`), S7comm, OPC-UA e M-Bus, todos `v1.0.0`, doados pela Palo Alto Networks e **não mantidos pela MITRE**: habilidades e dependências ficam congeladas como entregues. Os repositórios `cisco-ios-xe-*-stig-baseline` (perfis InSpec do SAF) e `ESCAN` (gêmeo digital de espectro), criados no mesmo período, não entraram por não serem ferramentas de defesa informada por ameaças.
+
+### Revisão incremental — 30/12/2026
+
+Varredura de `attack.mitre.org` (Updates, ATT&CK Data & Tools e `CHANGELOG.md` do site) e da [organização `mitre-attack`](https://github.com/orgs/mitre-attack/repositories): **21 repositórios, nenhum novo** e nenhuma ferramenta ou framework novo. O push de 29/12/2026 no Navigator não gerou tag nova (segue `v5.3.2`); REST API (`v4.26.1` · `v4.27.0-alpha.2`) e ATT&CK Data Model (`v4.12.0` · `v5.0.0-beta.3`) também não mudaram.
+
+| Item | Antes | Agora |
+|---|---|---|
+| ATT&CK e domínios (E001, E111, E115, E116, E117), STIX 2.1/2.0 (E026, E027), Excel (E136) | v20.1 · 05/11/2026 | **v20.2 · 23/12/2026** (tags `v20.2` e `ATT&CK-v20.2`; planilhas v20.2 publicadas) |
+| ATT&CK Website (E075) | v5.2.1 | **v5.2.2 · 22/12/2026** |
+| mitreattack-python (E028) | 6.4.1 | **6.5.0 · 23/12/2026** (PyPI) |
+| Workbench TAXII Server (E030) | v2.0.1 | **v2.0.2** (11/12/2026) |
+| Workbench (E025) | v4.20.0-alpha.1 | **v4.20.0-beta.1** (14/12/2026); estável segue v4.19.0 |
+
+Conteúdo da v20.2 segundo a página Updates (December 2026): o framework agêntico ofensivo de código aberto **ARTEX (S9069)**, o grupo **VAPOR PANDA (G1060)**, a campanha **Hugging Face Agent Intrusion (C0068)**, primeira do ATT&CK conduzida por agentes de IA sem direção humana, e **2026 Attacks on Refrigeration Systems (C0067)**, campanha Enterprise + ICS contra controladores de refrigeração de cerca de 700 lojas na França. ARTEX é software adversário catalogado no ATT&CK, não ferramenta MITRE, e por isso não ganhou entrada. Contagens de objetos não conferidas contra o bundle STIX nesta rodada.
