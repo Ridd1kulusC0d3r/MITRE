@@ -15,7 +15,7 @@
   "output": "Consultas e exportações reproduzíveis",
   "priority": "P1",
   "status": "ativo",
-  "version": "6.4.1 · 18/11/2026 (PyPI)",
+  "version": "6.5.0 · 23/12/2026 (PyPI)",
   "formats": [
     "Python"
   ],
@@ -28,6 +28,6 @@
   "license_api": "Apache-2.0",
   "pushed_at": "2026-11-18T16:31:58Z",
   "latest_release": "v6.4.1 · 2026-11-18",
-  "reviewed_on": "2026-11-21",
-  "verification": "PyPI (upload de 18/11/2026) e tag Git v6.4.1 conferidos em 21/11/2026"
+  "reviewed_on": "2026-12-30",
+  "verification": "PyPI (upload de 23/12/2026) e tag Git v6.5.0 (commit chore(release): 6.5.0 de 23/12/2026) conferidos em 30/12/2026"
 }
