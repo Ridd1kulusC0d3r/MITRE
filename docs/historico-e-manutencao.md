@@ -237,3 +237,17 @@ Mudanças que afetam quem mapeia por ID: técnicas de hardware e aceleradores (A
 Varredura de `attack.mitre.org` (menu Resources, ATT&CK Data & Tools e `CHANGELOG.md` do site) e das organizações `mitre-attack` (20 repositórios na busca, mais `caret`), `mitre-atlas` e `center-for-threat-informed-defense`: **nenhum repositório novo** nelas e nenhuma tag nova (`git ls-remote`) em Navigator `v5.3.2`, Workbench `v4.19.0` (`v4.20.0-alpha.1`), REST API `v4.26.1` (`v4.27.0-alpha.2`), TAXII Server `v2.0.1`, `attack-stix-data` `v20.1`, ATT&CK Data Model (`v5.0.0-beta.3`; npm `latest` 4.10.1, `next` 4.12.0) e ATLAS Data `v2026.11`. `mitreattack-python` segue em **6.4.1** no PyPI; ATT&CK em **v20.1** e o site em **v5.2.1**.
 
 Única novidade, na organização `mitre`: o **Caldera for OT (E131)** passou de 6 para **10 plugins** em 19/11/2026. Os novos são IEC 104 (com binários em `mitre/iec104-payloads`), S7comm, OPC-UA e M-Bus, todos `v1.0.0`, doados pela Palo Alto Networks e **não mantidos pela MITRE**: habilidades e dependências ficam congeladas como entregues. Os repositórios `cisco-ios-xe-*-stig-baseline` (perfis InSpec do SAF) e `ESCAN` (gêmeo digital de espectro), criados no mesmo período, não entraram por não serem ferramentas de defesa informada por ameaças.
+
+### Revisão incremental — 01/01/2027
+
+Varredura de `attack.mitre.org` (Updates, ATT&CK Data & Tools e `CHANGELOG.md` do site) e da organização `mitre-attack` (20 repositórios na busca, mais `caret`): **nenhum repositório, ferramenta ou framework novo**. A novidade é de versão:
+
+| Item | Antes | Agora |
+|---|---|---|
+| ATT&CK (E001, E111, E115, E116, E117), STIX 2.1 (E026), STIX 2.0 (E027) e Excel (E136) | v20.1 · 05/11/2026 | **v20.2 · 23/12/2026** (`index.json`, tag `ATT&CK-v20.2` em `mitre/cti`, planilhas `*-attack-v20.2.xlsx`) |
+| ATT&CK Website (E075) | v5.2.1 | **v5.2.2 · 22/12/2026** |
+| mitreattack-python (E028) | 6.4.1 | **6.5.0 · 23/12/2026** (PyPI) |
+| Workbench TAXII Server (E030) | v2.0.1 | **v2.0.2** (commit de 11/12/2026) |
+| Workbench (E025) | v4.20.0-alpha.1 | **v4.20.0-beta.1** (14/12/2026); estável segue v4.19.0 |
+
+A v20.2 é um *Agile release* que adiciona ARTEX (S9069), framework ofensivo agêntico de código aberto; o grupo VAPOR PANDA (G1060), ligado à China e usuário do ARTEX desde out/2026; a campanha C0068, intrusão na Hugging Face conduzida por agentes de IA sem operador humano; e a C0067, contra controladores de refrigeração de cerca de 700 lojas na França (Enterprise e ICS). Os quatro objetos foram conferidos no bundle STIX 2.1. Sem tag nova em Navigator `v5.3.2`, REST API `v4.26.1` (`v4.27.0-alpha.2`) e ATT&CK Data Model (`v5.0.0-beta.3`; npm `latest` 4.10.1, `next` 4.12.0).
