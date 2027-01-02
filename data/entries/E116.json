@@ -12,7 +12,7 @@
   "output": "Cenários mobile e requisitos de telemetria",
   "priority": "P2",
   "status": "ativo",
-  "version": "v20.1 · 05/11/2026",
+  "version": "v20.2 · 22/12/2026",
   "formats": [
     "STIX 2.1"
   ],
@@ -21,6 +21,6 @@
     "E003"
   ],
   "notes": "v20: 12 táticas, 78 técnicas, 47 subtécnicas, 124 Detection Strategies, 211 Analytics. Relevante para fraude em mobile banking.",
-  "reviewed_on": "2026-11-11",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+  "reviewed_on": "2027-01-02",
+  "verification": "Verificado em 02/01/2027: tag v20.2 de mitre-attack/attack-stix-data (23/12/2026), CHANGELOG do site (v5.2.2, 22/12/2026) e página Updates - December 2026"
 }

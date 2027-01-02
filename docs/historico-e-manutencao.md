@@ -237,3 +237,20 @@ Mudanças que afetam quem mapeia por ID: técnicas de hardware e aceleradores (A
 Varredura de `attack.mitre.org` (menu Resources, ATT&CK Data & Tools e `CHANGELOG.md` do site) e das organizações `mitre-attack` (20 repositórios na busca, mais `caret`), `mitre-atlas` e `center-for-threat-informed-defense`: **nenhum repositório novo** nelas e nenhuma tag nova (`git ls-remote`) em Navigator `v5.3.2`, Workbench `v4.19.0` (`v4.20.0-alpha.1`), REST API `v4.26.1` (`v4.27.0-alpha.2`), TAXII Server `v2.0.1`, `attack-stix-data` `v20.1`, ATT&CK Data Model (`v5.0.0-beta.3`; npm `latest` 4.10.1, `next` 4.12.0) e ATLAS Data `v2026.11`. `mitreattack-python` segue em **6.4.1** no PyPI; ATT&CK em **v20.1** e o site em **v5.2.1**.
 
 Única novidade, na organização `mitre`: o **Caldera for OT (E131)** passou de 6 para **10 plugins** em 19/11/2026. Os novos são IEC 104 (com binários em `mitre/iec104-payloads`), S7comm, OPC-UA e M-Bus, todos `v1.0.0`, doados pela Palo Alto Networks e **não mantidos pela MITRE**: habilidades e dependências ficam congeladas como entregues. Os repositórios `cisco-ios-xe-*-stig-baseline` (perfis InSpec do SAF) e `ESCAN` (gêmeo digital de espectro), criados no mesmo período, não entraram por não serem ferramentas de defesa informada por ameaças.
+
+### Revisão incremental — 02/01/2027
+
+Varredura de `attack.mitre.org` (Updates, Version History, ATT&CK Data & Tools e `CHANGELOG.md` do site) e da organização [`mitre-attack`](https://github.com/orgs/mitre-attack/repositories): **20 repositórios na busca, nenhum novo**. Em `center-for-threat-informed-defense` e `mitre-atlas` também não surgiu repositório novo. Na organização `mitre`, `cpsa-ow-models` e `cpsa-assistant-data` (11/12/2026) não entraram porque são pesquisa sobre análise de protocolos criptográficos, não ferramentas de defesa informada por ameaças.
+
+Novidade principal: **ATT&CK v20.2** (site v5.2.2 em 22/12/2026; tag `v20.2` de `attack-stix-data` e `ATT&CK-v20.2` de `mitre/cti` em 23/12/2026). É uma release Agile de CTI: traz o framework agêntico **ARTEX (S9069)**, o grupo **VAPOR PANDA (G1060)** e duas campanhas. A **C0068** é a intrusão na Hugging Face por agentes de IA, a primeira campanha ATT&CK conduzida por agentes sem direção humana. A **C0067** é Enterprise + ICS e atingiu controladores de refrigeração em cerca de 700 lojas na França.
+
+| Item | Antes | Agora |
+|---|---|---|
+| ATT&CK, ICS, Mobile, Detection Strategies, Updates, Excel (E001, E115, E116, E117, E111, E136) | v20.1 · 05/11/2026 | **v20.2 · 22/12/2026** |
+| ATT&CK STIX 2.1 (E026) e STIX 2.0 (E027) | v20.1 | **v20.2** |
+| ATT&CK Website (E075) | v5.2.1 | **v5.2.2** |
+| mitreattack-python (E028) | 6.4.1 | **6.5.0 · 23/12/2026** (PyPI) |
+| Workbench TAXII Server (E030) | v2.0.1 | **v2.0.2** (tag de 11/12/2026) |
+| Workbench (E025) | v4.19.0 · v4.20.0-alpha.1 | v4.19.0 · **v4.20.0-beta.1** (14/12/2026) |
+
+Sem mudança: Navigator `v5.3.2`, REST API `v4.26.1` (`v4.27.0-alpha.2`) e ATT&CK Data Model (`v5.0.0-beta.3`; no npm, `latest` 4.10.1 e `next` 4.12.0).

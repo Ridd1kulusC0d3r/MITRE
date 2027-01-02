@@ -15,7 +15,7 @@
   "output": "Snapshots versionados de objetos e relações",
   "priority": "P1",
   "status": "ativo",
-  "version": "v20.1 · 05/11/2026",
+  "version": "v20.2 · 22/12/2026",
   "formats": [
     "STIX 2.1"
   ],
@@ -28,6 +28,6 @@
   "license_api": "NOASSERTION",
   "pushed_at": "2026-11-05T16:45:25Z",
   "latest_release": "v20.1 · 2026-11-05",
-  "reviewed_on": "2026-11-11",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+  "reviewed_on": "2027-01-02",
+  "verification": "Tag Git v20.2 conferida via git ls-remote e fetch em 02/01/2027 (commit de 23/12/2026)"
 }

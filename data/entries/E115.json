@@ -12,7 +12,7 @@
   "output": "Cenários OT com técnicas, ativos e mitigações",
   "priority": "P1",
   "status": "ativo",
-  "version": "v20.1 · 05/11/2026",
+  "version": "v20.2 · 22/12/2026",
   "formats": [
     "STIX 2.1"
   ],
@@ -23,6 +23,6 @@
     "E006"
   ],
   "notes": "v20: 12 táticas, 78 técnicas, 26 subtécnicas, 18 Assets, 106 Detection Strategies, 302 Analytics. Subtécnicas existem desde a v19.",
-  "reviewed_on": "2026-11-11",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+  "reviewed_on": "2027-01-02",
+  "verification": "Verificado em 02/01/2027: tag v20.2 de mitre-attack/attack-stix-data (23/12/2026), CHANGELOG do site (v5.2.2, 22/12/2026) e página Updates - December 2026"
 }

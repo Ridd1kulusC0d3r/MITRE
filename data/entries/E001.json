@@ -16,7 +16,7 @@
   "output": "Técnicas e procedimentos com evidência",
   "priority": "P1",
   "status": "ativo",
-  "version": "v20.1 · 05/11/2026 (v20.0 em 13/10/2026)",
+  "version": "v20.2 · 22/12/2026 (v20.0 em 13/10/2026)",
   "formats": [
     "STIX 2.1",
     "STIX 2.0",
@@ -33,7 +33,7 @@
     "E037",
     "E117"
   ],
-  "notes": "v19 dividiu Defense Evasion em Stealth (TA0005) e Defense Impairment (TA0112); v20 trouxe técnicas de IA (prompt injection direta e indireta T1699/T1698, AI-Enabled Exfiltration T1700) e anti-automação (T1696). Enterprise v20.1: 227 técnicas, 479 subtécnicas, 706 Detection Strategies, 1.773 Analytics. A v20.1 (05/11/2026) é correção de dados: nenhuma técnica entrou, saiu ou mudou de nome em Enterprise, Mobile ou ICS. Seções do site: Matrices, Tactics, Techniques, Mitigations, Assets (ICS), Detection Strategies, Analytics, Data Components, Groups, Software e Campaigns.",
-  "reviewed_on": "2026-11-11",
-  "verification": "Verificado na fonte (dados, tag Git ou PyPI) em 11/11/2026"
+  "notes": "v19 dividiu Defense Evasion em Stealth (TA0005) e Defense Impairment (TA0112); v20 trouxe técnicas de IA (prompt injection direta e indireta T1699/T1698, AI-Enabled Exfiltration T1700) e anti-automação (T1696). Enterprise v20.1: 227 técnicas, 479 subtécnicas, 706 Detection Strategies, 1.773 Analytics. A v20.1 (05/11/2026) é correção de dados: nenhuma técnica entrou, saiu ou mudou de nome em Enterprise, Mobile ou ICS. Seções do site: Matrices, Tactics, Techniques, Mitigations, Assets (ICS), Detection Strategies, Analytics, Data Components, Groups, Software e Campaigns. A v20.2 (22/12/2026) é release Agile de CTI: framework agêntico ARTEX (S9069), grupo VAPOR PANDA (G1060), campanha C0068 (intrusão na Hugging Face por agentes de IA, a primeira campanha ATT&CK conduzida por agentes sem direção humana) e campanha C0067 (Enterprise + ICS contra controladores de refrigeração em cerca de 700 lojas na França).",
+  "reviewed_on": "2027-01-02",
+  "verification": "Verificado em 02/01/2027: tag v20.2 de mitre-attack/attack-stix-data (23/12/2026), CHANGELOG do site (v5.2.2, 22/12/2026) e página Updates - December 2026"
 }
